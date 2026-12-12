@@ -1,8 +1,6 @@
 name: Run YouTube Script Daily
 
 on:
-  schedule:
-    - cron: "0 15 * * *"
   workflow_dispatch:
     inputs:
       environment:
